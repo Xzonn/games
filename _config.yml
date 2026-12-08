@@ -34,7 +34,7 @@ plugins:
 repository: Xzonn/games
 sass:
   sass_dir: assets/css
-  load_paths: 
+  load_paths:
     - assets/css
     - node_modules
   sourcemap: always
